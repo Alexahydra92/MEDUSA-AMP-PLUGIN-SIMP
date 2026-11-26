@@ -1,66 +1,143 @@
 
-# MEDUSA AMP PLUGIN SIMP
+# 🐍 MEDUSA AMP PLUGIN SIMP
 
 <p align="center">
-  <img src="assets/medusa-banner.png" width="100%" alt="MEDUSA AMP">
+  <img src="medusa-banner.png" width="100%" alt="MEDUSA AMP PLUGIN SIMP">
 </p>
 
-<h1 align="center">MEDUSA AMP PLUGIN SIMP</h1>
-
-<p align="center">Professional Audio Plugin Development</p>
+<p align="center">
+  <strong>PROFESSIONAL AUDIO PLUGIN DEVELOPMENT</strong>
+</p>
 
 <p align="center">
-  **Developed by: Hydra Alexa**
+  <strong>Created by HYDRA ALEXA</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Alexahydra92">
+    GitHub Profile
+  </a>
+  |
+  <a href="https://www.facebook.com/hydraalexa">
+    Facebook
+  </a>
 </p>
 
 ---
 
-## ABOUT THE DEVELOPER
+## 🎛️ ABOUT THE PROJECT
 
-**Name:** Hydra Alexa
+**MEDUSA AMP PLUGIN SIMP** is an audio software development project focused on amplifier processing, digital signal processing (DSP), and professional audio plugin technology.
 
-**Developer:** Hydra Alexa
+The project aims to develop a custom audio amplifier plugin with real-time audio processing and a dedicated graphical user interface.
 
-**Country:** Indonesia
-
-**Specialization:** Audio Software Development, DSP Engineering, VST3 Plugin Development.
-
-**Facebook:** [Hydra Alexa](https://www.facebook.com/hydraalexa)
-
----
-
-## ABOUT THE PROJECT
-
-MEDUSA AMP PLUGIN SIMP is an audio plugin project focused on professional audio processing and amplifier technology.
-
-## SCREENSHOTS
+## 👨‍💻 ABOUT THE DEVELOPER
 
 <p align="center">
-  <img src="assets/medusa-main.png" width="800" alt="MEDUSA Interface">
+  <img src="hydra-alexa.png" width="180" alt="Hydra Alexa">
 </p>
 
-## FEATURES
+<h3 align="center">HYDRA ALEXA</h3>
 
-- Professional audio processing
-- Custom plugin interface
-- VST3 plugin support
-- Real-time audio processing
+<p align="center">
+  Independent Audio Software Developer
+</p>
 
-## TECHNOLOGY
+| Information | Details |
+|:---|:---|
+| Name | Hydra Alexa |
+| Developer | Hydra Alexa |
+| Country | Indonesia |
+| GitHub | [@Alexahydra92](https://github.com/Alexahydra92) |
+| Facebook | [Hydra Alexa](https://www.facebook.com/hydraalexa) |
+| Field | Audio Software Development |
+| Specialization | DSP Engineering & VST3 Development |
 
-- C++
-- JUCE Framework
-- CMake
-- VST3 SDK
+## 🖥️ PLUGIN SCREENSHOTS
+
+<p align="center">
+  <img src="medusa-main.png" width="900" alt="MEDUSA AMP Main Interface">
+</p>
+
+<p align="center">
+  <em>MEDUSA AMP Plugin Interface</em>
+</p>
+
+## ⚡ FEATURES
+
+- Custom Audio Amplifier Processing
+- Real-Time Audio Processing
+- Digital Signal Processing (DSP)
+- Custom Graphical User Interface
+- Equalizer Processing
+- Overdrive Processing
+- Noise Gate Processing
+- Cabinet Impulse Response (IR)
+- VST3 Plugin Development
+
+## 🛠️ TECHNOLOGY STACK
+
+| Technology | Purpose |
+|:---|:---|
+| C++ | Core Audio Processing |
+| JUCE Framework | Audio Plugin Framework |
+| CMake | Build System |
+| VST3 SDK | Plugin Format |
+| DSP | Digital Signal Processing |
+
+## 📂 PROJECT SOURCE FILES
+
+| File | Description |
+|:---|:---|
+| `AmpModel.cpp` | Amplifier Modeling |
+| `CabinetIR.cpp` | Cabinet Impulse Response |
+| `Equalizer.cpp` | Equalizer Processing |
+| `NoiseGate.cpp` | Noise Gate Processing |
+| `Overdrive.cpp` | Overdrive Processing |
+| `PluginProcessor.cpp` | Main Audio Processing |
+| `PluginProcessor.h` | Processor Header |
+| `PluginEditor.cpp` | Plugin Interface |
+| `PluginEditor.h` | Editor Header |
+| `MedusaPaths.h` | Project Path Configuration |
+
+## 📥 INSTALLATION & BUILD
+
+This project is developed using C++ and the JUCE audio framework.
+
+General build requirements:
+
+1. C++ compatible compiler
+2. CMake
+3. JUCE Framework
+4. VST3 SDK
+
+Build instructions and dependencies will be documented as the project develops.
+
+## 📸 PROJECT GALLERY
+
+More screenshots and project updates will be added here.
+
+## 🌐 CONNECT WITH THE DEVELOPER
+
+<p align="center">
+  <a href="https://github.com/Alexahydra92">
+    <img src="https://img.shields.io/badge/GitHub-Alexahydra92-black?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.facebook.com/hydraalexa">
+    <img src="https://img.shields.io/badge/Facebook-Hydra%20Alexa-blue?style=for-the-badge&logo=facebook" alt="Facebook">
+  </a>
+</p>
 
 ---
 
-## DEVELOPER
+## © COPYRIGHT
 
-Created and developed by **Hydra Alexa**
+**MEDUSA AMP PLUGIN SIMP**
 
-© 2026 Hydra Alexa. All Rights Reserved.
+Created and developed by **HYDRA ALEXA**.
+
+Copyright © 2026 Hydra Alexa. All Rights Reserved.
 
 <p align="center">
-  Made with passion for audio technology in Indonesia.
+  <strong>MADE WITH PASSION FOR AUDIO TECHNOLOGY IN INDONESIA 🇮🇩</strong>
 </p>
